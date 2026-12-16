@@ -4,8 +4,8 @@
   <meta charset="UTF-8">
   <title>Decent Removal — Local SEO & Website Development | RSF Soft Case Studies</title>
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <link rel="stylesheet" href="css/styles.css">
-  <link rel="stylesheet" href="css/pages.css">
+  <link rel="preload" as="style" href="css/styles.css" onload="this.onload=null;this.rel=\'stylesheet\'"><noscript><link rel="stylesheet" href="css/styles.css"></noscript>
+  <link rel="preload" as="style" href="css/pages.css" onload="this.onload=null;this.rel=\'stylesheet\'"><noscript><link rel="stylesheet" href="css/pages.css"></noscript>
   <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css" rel="stylesheet">
   <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;800;900&family=Inter:wght@400;500;700&display=swap" rel="stylesheet">
   <style>
@@ -20,6 +20,7 @@
     .cs-results li { background: rgba(0,0,0,0.5); padding: 20px; border-radius: 10px; font-weight: 600; font-size: 1.1rem; text-align: center; border: 1px solid rgba(255,255,255,0.1); }
     @media (max-width: 768px) { .cs-grid { grid-template-columns: 1fr; } }
   </style>
+  <link rel="preconnect" href="https://cdnjs.cloudflare.com" crossorigin>
 </head>
 <body class="dark-theme">
 
@@ -37,7 +38,7 @@
           <span style="background:rgba(255,255,255,0.05); padding:8px 18px; border-radius:30px; border:1px solid rgba(255,255,255,0.1);"><i class="fa fa-calendar-alt" style="color:#06d6f0; margin-right:8px;"></i>Partnered Since: <strong>2020</strong></span>
           <span style="background:rgba(255,255,255,0.05); padding:8px 18px; border-radius:30px; border:1px solid rgba(255,255,255,0.1);"><i class="fa fa-globe" style="color:#06d6f0; margin-right:8px;"></i>Website: <strong><a href="https://www.decentremoval.co.uk" target="_blank" rel="noopener noreferrer" style="color:#06d6f0; text-decoration:underline;">decentremoval.co.uk</a></strong></span>
         </div>
-        <img src="img/cs-usa-ecommerce.png" alt="Decent Removal — Local SEO & Website Development" class="cs-hero-img">
+        <img src="img/cs-usa-ecommerce.png" alt="Decent Removal — Local SEO & Website Development" class="cs-hero-img" loading="lazy" decoding="async">
       </div>
     </section>
 
@@ -76,6 +77,6 @@
   </main>
 
   <div id="site-footer"></div>
-  <script src="js/shared.js?v=1.0.3"></script>
+  <script defer src="js/shared.js?v=1.0.3"></script>
 </body>
 </html>

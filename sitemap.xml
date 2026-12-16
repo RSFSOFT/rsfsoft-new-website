@@ -45,4 +45,5 @@
   <url><loc>https://rsfsoft.co.uk/privacy-policy.html</loc><changefreq>yearly</changefreq><priority>0.4</priority></url>
   <url><loc>https://rsfsoft.co.uk/terms-and-conditions.html</loc><changefreq>yearly</changefreq><priority>0.4</priority></url>
   <url><loc>https://rsfsoft.co.uk/refund-policy.html</loc><changefreq>yearly</changefreq><priority>0.4</priority></url>
+  <url><loc>https://rsfsoft.co.uk/pricing.html</loc><changefreq>weekly</changefreq><priority>0.9</priority></url>
 </urlset>

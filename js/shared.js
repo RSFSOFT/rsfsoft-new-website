@@ -144,10 +144,11 @@ const NAV_HTML = `
 
       <!-- PRICING -->
       <li class="nav-item has-dropdown">
-        <a href="index.html#calculator" class="nav-link nav-link-arrow">
+        <a href="pricing.html" class="nav-link nav-link-arrow">
           Pricing <i class="fa fa-chevron-down" style="font-size:0.65rem;margin-left:4px;"></i>
         </a>
         <ul class="dropdown-menu">
+          <li><a href="pricing.html"><i class="fa fa-tags" style="width:18px;color:#06d6f0;"></i> All Pricing Plans</a></li>
           <li><a href="seo-packages.html"><i class="fa fa-search" style="width:18px;color:#7c3aed;"></i> SEO Packages</a></li>
           <li><a href="social-media-packages.html"><i class="fab fa-instagram" style="width:18px;color:#ec4899;"></i> Social Media Packages</a></li>
           <li><a href="ppc-packages.html"><i class="fa fa-ad" style="width:18px;color:#f97316;"></i> PPC Packages</a></li>
@@ -207,6 +208,7 @@ const NAV_HTML = `
       </div>
       <div class="mobile-section">
         <div class="mobile-section-head">Pricing</div>
+        <a href="pricing.html">All Pricing Plans</a>
         <a href="seo-packages.html">SEO Packages</a>
         <a href="social-media-packages.html">Social Media Packages</a>
         <a href="ppc-packages.html">PPC Packages</a>
