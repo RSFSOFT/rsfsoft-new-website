@@ -10,7 +10,7 @@ const NAV_HTML = `
     <span class="ticker-sep">|</span>
     <span><i class="fa fa-phone" style="margin-right:5px;"></i> UK Office: <a href="tel:+441296794358">+441296794358</a></span>
     <span class="ticker-sep">|</span>
-    <span><i class="fa fa-phone" style="margin-right:5px;"></i> PK Operations: <a href="tel:+923200605762">+92-320-060-5762</a></span>
+    <span><i class="fa fa-phone" style="margin-right:5px;"></i> PK Office (Lahore): <a href="tel:+923200605762" style="font-weight:800;text-decoration:underline;">+923200605762</a></span>
     <span class="ticker-sep">|</span>
     <span><i class="fa fa-clock" style="margin-right:5px;"></i> Monday to Friday, 9am&ndash;6pm</span>
     <span class="ticker-sep">|</span>
@@ -279,7 +279,8 @@ const FOOTER_HTML = `
         <div class="footer-head">Contact Info</div>
         <div class="footer-contacts">
           <div class="fci"><span></span><span>UK Registered Office: <a href="tel:+441296794358">+441296794358</a></span></div>
-          <div class="fci"><span></span><span>PK Operations: <a href="tel:+923200605762">+92-320-060-5762</a></span></div>
+          <div class="fci"><span></span><span>PK Operations (Lahore): <a href="tel:+923200605762"><strong>+923200605762</strong></a></span></div>
+          <div class="fci"><span></span><span>PK Office: Liberty Roundabout, IEP Building 2nd Floor, Office 3, Main Boulevard, Block D1 Gulberg III, Lahore, 54000</span></div>
           <div class="fci"><span></span><span>Email: <a href="mailto:info@rsfsoft.co.uk">info@rsfsoft.co.uk</a></span></div>
           <div class="fci"><span></span><span>Hours: Monday to Friday, 9am&ndash;6pm</span></div>
         </div>
@@ -290,7 +291,8 @@ const FOOTER_HTML = `
       <p class="footer-copy" style="margin-bottom:8px;">&copy; 2026 RSFSOFT LTD. All Rights Reserved.</p>
       <p style="font-size:0.72rem; color:rgba(148, 163, 184, 0.7); max-width:850px; margin:0 auto 16px; line-height:1.6; font-family:sans-serif;">
         RSFSOFT LTD is registered in England &amp; Wales (Company Number: 12874141).<br>
-        Registered Office: 2nd Floor College House, 17 King Edwards Road, Ruislip, Middlesex, HA4 7AE, United Kingdom.
+        Registered Office: 2nd Floor College House, 17 King Edwards Road, Ruislip, Middlesex, HA4 7AE, United Kingdom.<br>
+        Pakistan Office (Lahore): Liberty Roundabout, IEP Building 2nd Floor, Office 3, Main Boulevard, Block D1 Gulberg III, Lahore, 54000 &bull; Tel: <a href="tel:+923200605762" style="color:#06d6f0;font-weight:700;">+923200605762</a>
       </p>
       <div style="display:flex;align-items:center;justify-content:center;gap:12px;margin:8px 0 20px;flex-wrap:wrap;color:rgba(255,255,255,0.6);font-size:1.6rem;width:100%;">
         <i class="fab fa-cc-visa" title="Visa" style="background:#fff;color:#1a1f71;border-radius:4px;padding:0 3px;height:22px;display:inline-flex;align-items:center;"></i>
